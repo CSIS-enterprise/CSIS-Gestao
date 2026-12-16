@@ -1,0 +1,8 @@
+# Segredos do docker-compose (ver .env.example) — nunca commitar de verdade.
+.env
+.env.prod
+# Cópias do banco feitas pelo serviço "backup" em produção.
+/backups
+# Metadados do macOS
+.DS_Store
+**/.DS_Store
