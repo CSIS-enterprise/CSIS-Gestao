@@ -92,8 +92,8 @@ ssh -i ssh-key-*.key ubuntu@<IP-PUBLICO>
 Já dentro do servidor:
 
 ```bash
-git clone https://github.com/cyberchristian92/CSIS-plataforma-v2.git
-cd CSIS-plataforma-v2
+git clone https://github.com/CSIS-enterprise/CSIS-Gestao.git
+cd CSIS-Gestao
 bash deploy/instalar.sh
 ```
 
@@ -132,7 +132,7 @@ WhatsApp/e-mail manualmente.
 ## Atualizar para a versão mais nova
 
 ```bash
-cd CSIS-plataforma-v2
+cd CSIS-Gestao
 bash deploy/atualizar.sh
 ```
 
@@ -140,12 +140,12 @@ Baixa o código novo do GitHub, reconstrói o que mudou e aplica as migrations d
 
 ## Backup
 
-- **Banco**: o serviço `backup` grava uma cópia por dia em `CSIS-plataforma-v2/backups/`
+- **Banco**: o serviço `backup` grava uma cópia por dia em `CSIS-Gestao/backups/`
   (guarda as 14 últimas).
 - **Arquivos enviados** ficam no volume Docker `uploads`. Para gerar uma cópia:
 
   ```bash
-  sudo docker run --rm -v csis-plataforma-v2_uploads:/u -v "$PWD/backups":/b alpine \
+  sudo docker run --rm -v csis-gestao_uploads:/u -v "$PWD/backups":/b alpine \
     tar czf /b/uploads-$(date +%F).tar.gz -C /u .
   ```
 
@@ -153,7 +153,7 @@ Baixa o código novo do GitHub, reconstrói o que mudou e aplica as migrations d
   contra perder a máquina. Do seu computador:
 
   ```bash
-  scp -i ssh-key-*.key -r ubuntu@<IP-PUBLICO>:CSIS-plataforma-v2/backups ./backups-csis
+  scp -i ssh-key-*.key -r ubuntu@<IP-PUBLICO>:CSIS-Gestao/backups ./backups-csis
   ```
 
 ## Trocar para domínio próprio
@@ -178,8 +178,8 @@ aberto; Ubuntu: `sudo systemctl mask sleep.target suspend.target`).
 Precisa do Docker (seção 1 do [guia de desenvolvimento](desenvolvimento.md)).
 
 ```bash
-git clone https://github.com/cyberchristian92/CSIS-plataforma-v2.git
-cd CSIS-plataforma-v2
+git clone https://github.com/CSIS-enterprise/CSIS-Gestao.git
+cd CSIS-Gestao
 cp .env.prod.example .env.prod
 ```
 

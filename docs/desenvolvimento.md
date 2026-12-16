@@ -55,8 +55,8 @@ de novo na sessão).
 ## 2. Rodar pela primeira vez
 
 ```bash
-git clone https://github.com/cyberchristian92/CSIS-plataforma-v2.git
-cd CSIS-plataforma-v2
+git clone https://github.com/CSIS-enterprise/CSIS-Gestao.git
+cd CSIS-Gestao
 cp .env.example .env          # opcional: os padrões já funcionam
 docker compose up -d --build
 ```
@@ -218,7 +218,7 @@ cd web && npm run build     # checa os tipos e gera o build
 ## 7. Onde fica cada coisa
 
 ```
-csis-platform-v2/
+CSIS-Gestao/
 ├── backend/                 API — NestJS + Prisma
 │   ├── prisma/
 │   │   ├── schema.prisma    modelo do banco (comece por aqui para entender os dados)

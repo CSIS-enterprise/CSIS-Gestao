@@ -17,8 +17,8 @@ Precisa só do [Git](https://git-scm.com/downloads) e do
 veja o guia). Nada de Node, Postgres ou LaTeX instalados à mão.
 
 ```bash
-git clone https://github.com/cyberchristian92/CSIS-plataforma-v2.git
-cd CSIS-plataforma-v2
+git clone https://github.com/CSIS-enterprise/CSIS-Gestao.git
+cd CSIS-Gestao
 docker compose up -d --build
 ```
 
